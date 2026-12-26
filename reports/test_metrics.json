@@ -1,0 +1,7 @@
+{
+  "test_accuracy": 0.8575293056807936,
+  "best_validation_accuracy": 0.8583032490974729,
+  "test_samples": 1109,
+  "classes": 37,
+  "device": "mps"
+}

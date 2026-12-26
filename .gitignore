@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Dataset and generated data
+data/raw/
+data/processed/*.db
+data/processed/*.sqlite
+data/processed/*.sqlite3
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
+
+# Development backups
+app_backup.py
+app_before_*.py
+*_before_ui.py
+
+# Development tools
+.agents/
+
+# Raw datasets
+data/raw/
+
+# Local prediction database
+data/processed/*.db
+
+# Local prediction database
+data/processed/*.db
